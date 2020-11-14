@@ -8,4 +8,6 @@ Folgende APIs werden begutachtet:
 1. [Google Maps Places API](https://developers.google.com/places/web-service/overview?hl=de)
 2. [Spotify Web API](https://developer.spotify.com/documentation/web-api/)
 
+weitere "API-Suchmaschine": [npmjs](https://www.npmjs.com/)
+
 
