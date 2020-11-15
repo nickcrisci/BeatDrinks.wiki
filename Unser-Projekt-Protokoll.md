@@ -22,11 +22,11 @@ weitere APIs:
 6.  uNoGS API (unofficial Netflix API)
 7.  "Kochrezepte API" / [Cocktail Db API](https://www.thecocktaildb.com/api.php)
 8.  Jokes API
-9.  [Pokemon GO API](https://pokeapi.co/)
+9.  [PokeAPI](https://pokeapi.co/) / Pokemon GO
 10. Minecraft API
 
 ernsthafte Auswahl: --> [RESTful APIs sind vermutlich gewollt]
-Google Maps, Spotify/Deezer, foodRelated, Pokemon GO
+* Google Maps, Spotify/Deezer, foodRelated, Pokemon/Minecraft
 
 
 ### 16.11.2020
