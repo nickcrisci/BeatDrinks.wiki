@@ -16,11 +16,17 @@ API-Suchmaschine: [npmjs](https://www.npmjs.com/) || [Api List](https://apilist.
 weitere APIs:
 1.  Currency Exchange API
 2.  Deezer API
-3.  Pokemon GO API
+3.  Chicken Coop (unofficial Metacritics API)
 4.  IMDb API
 5.  Temp Mail API
 6.  uNoGS API (unofficial Netflix API)
-7.  "Kochrezepte API"
-8.  Chicken Coop (unofficial Metacritics API)
-9.  Jokes API
+7.  "Kochrezepte API" / [Cocktail Db API](https://www.thecocktaildb.com/api.php)
+8.  Jokes API
+9.  [Pokemon GO API](https://pokeapi.co/)
 10. Minecraft API
+
+ernsthafte Auswahl: --> [RESTful APIs sind vermutlich gewollt]
+Google Maps, Spotify/Deezer, foodRelated, Pokemon GO
+
+
+### 16.11.2020
