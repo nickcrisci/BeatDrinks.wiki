@@ -25,11 +25,10 @@ weitere APIs:
 9.  [PokeAPI](https://pokeapi.co/) / Pokemon GO
 10. Minecraft API
 11. Dropbox API
-
-ernsthafte Auswahl: --> [RESTful APIs sind vermutlich gewollt]
-* Google Maps, Spotify/Deezer, foodRelated, Pokemon/Minecraft, Dropbox
+12. TheAudioDB
+13. TheMealDB
 
 
 ### 16.11.2020
-
+(Spotify API & eigene Cocktail DB)
 Nach der heutigen Vorlesung zu Diensten im Web wurde die Relevanz der Nutzerdaten, welche durch Drittmodule eventuell gesichert werden, zu schützen sind, sodass primär nach Open Data Services gesucht wird.
