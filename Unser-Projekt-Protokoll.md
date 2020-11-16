@@ -35,6 +35,14 @@ weitere APIs:
 (Spotify API & eigene Cocktail DB)
 Nach der heutigen Vorlesung zu Diensten im Web wurde die Relevanz der Nutzerdaten, welche durch Drittmodule eventuell gesichert werden, zu schützen sind, sodass primär nach Open Data Services gesucht wird. Zunächst muss die Domäne/Nutzungskontext erschlossen werden, welche mit einem Domänenmodell veranschaulicht werden muss, damit anhand dieser Darstellung benötigte APIs Dritter ausgewählt werden können.
 
-Domäne: **Von der Arbeit abschalten**
+Domäne/Problemraum: **Von der Arbeit abschalten** --> Ziel: Unser System soll den Nutzer in der Domäne unterstützen (zu Teilen!).
 
-Um die Domäne zu erfassen, wurde auf Microsoft Teams zurückgegriffen. Dort wurden ...
+Um die Domäne zu erfassen, wurde auf Microsoft Teams [LINK] zurückgegriffen. Dort wurden erste Entwürfe des Domänenmodells anhand der Analyse des Domänraums konzipiert. ...
+
+Zielhierarchie:
+1. strategische Ziele: Ablenkung vom Alltag, Findungsübernahme von Entspannungsmitteln
+2. taktische Ziele: automatisiertes Zusammenstellen von passenden Komponenten, Freizeitaktivitäten, Stimmungsunterstützung
+3. operative Ziele: passende Kombination aus Cocktail & Musik
+
+Use Case Instanz/Szenario:
+1. a
