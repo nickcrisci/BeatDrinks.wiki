@@ -1,6 +1,8 @@
 # Projekt Protokoll
 ## Zur Protokollierung unserer Besprechungen
 
+***
+
 ### **14.11.2020**
 Wir haben uns auf dem Discord Server [[zum Beitreten hier klicken](https://discord.gg/pWBd9ymhkX)] um 14:00 Uhr getroffen und uns erste Gedanken zur Projektidee gemacht. Dabei sind auch mehrere Ideen entstanden, über die wir jedoch noch weiter diskutieren müssen.
 
@@ -10,6 +12,7 @@ folgende APIs werden begutachtet:
 
 API-Suchmaschine: [npmjs](https://www.npmjs.com/) || [Api List](https://apilist.fun/) || [ProgrammableWeb](https://www.programmableweb.com/apis/directory)
 
+***
 
 ### **15.11.2020**
 
@@ -28,11 +31,12 @@ weitere APIs:
 12. TheAudioDB
 13. TheMealDB
 
+***
 
 ### 16.11.2020
 (Spotify API & eigene Cocktail DB)
 Nach der heutigen Vorlesung zu Diensten im Web wurde die Relevanz der Nutzerdaten, welche durch Drittmodule eventuell gesichert werden, zu schützen sind, sodass primär nach Open Data Services gesucht wird. Zunächst muss die Domäne/Nutzungskontext erschlossen werden, welche mit einem Domänenmodell veranschaulicht werden muss, damit anhand dieser Darstellung benötigte APIs Dritter ausgewählt werden können.
 
 Domäne: **Von der Arbeit abschalten**
-***
+
 Um die Domäne zu erfassen, wurde auf Microsoft Teams zurückgegriffen. Dort wurden ...
