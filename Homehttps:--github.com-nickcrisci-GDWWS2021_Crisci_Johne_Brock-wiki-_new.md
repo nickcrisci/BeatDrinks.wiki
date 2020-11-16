@@ -1,4 +1,4 @@
-# Willkommen in unserem GDWWS2021_Crisci_Johne_Brock Wiki!
+# Willkommen im GDWWS2021_Crisci_Johne_Brock Wiki!
 
 Projekt Protokoll: [Protokoll][1]
 
