@@ -31,3 +31,5 @@ ernsthafte Auswahl: --> [RESTful APIs sind vermutlich gewollt]
 
 
 ### 16.11.2020
+
+Nach der heutigen Vorlesung zu Diensten im Web wurde die Relevanz der Nutzerdaten, welche durch Drittmodule eventuell gesichert werden, zu schützen sind, sodass primär nach Open Data Services gesucht wird.
