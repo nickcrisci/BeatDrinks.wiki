@@ -38,7 +38,7 @@ Domäne/Problemraum: **Von der Arbeit abschalten**
 
 --> Ziel: Unser System soll den Nutzer in der Domäne unterstützen (zu Teilen!).
 
-Um die Domäne zu erfassen, wurde auf Microsoft Teams [LINK] zurückgegriffen. Dort wurden erste Entwürfe des Domänenmodells anhand der Analyse des Domänraums konzipiert. ...
+Um die Domäne zu erfassen, wurde beschlossen, auf Microsoft Teams [LINK] zurückzugreifen. Dort sollen erste Entwürfe des Domänenmodells anhand der Analyse des Domänraums gemeinsam konzipiert werden in den nächsten Tagen.
 
 Zielhierarchie:
 1. strategische Ziele: Ablenkung vom Alltag, Findungsübernahme von Entspannungsmitteln
