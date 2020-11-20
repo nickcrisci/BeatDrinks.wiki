@@ -46,4 +46,8 @@ Zielhierarchie:
 3. operative Ziele: passende Kombination aus Cocktail & Musik
 
 Use Case Instanz/Szenario:
-1. a
+1. Der gestresste Nutzer kommt von seinem Arbeitsplatz nach Hause und möchte nun einfach nur entspannen. Als Alternative zum klassischen "Feierabendbier" möchte er/sie sich nun einen Cocktail genehmigen. Zur Entspannung zu Hause gehört auch die richtige Musik, um den Tag ausklingen zu lassen. An dieser Stelle kommt unser System ins Spiel, mit dem der Nutzer sich eine passende Kombination aus einem Cocktailrezept und einer Playlist aus Musik heraussuchen kann, damit er es nicht selbst machen muss.
+
+2. Besonders kleinere Barbetreiber haben nicht immer die größte Expertise, wenn es darum geht, die richtige Musik auszuwählen, die in der Kneipe/Bar läuft. Außerdem sind große Rezeptbücher für aufwendigere Cocktails sehr unpraktisch in solch einer Umgebung. Hier würde unser System Abhilfe schaffen, da es dem Barkeeper die Arbeit abnimmt, Rezepte für bestellte Cocktails herauszusuchen, und liefert dabei noch die passende Musik.
+
+3. Auch in kleineren Party-Szenarien zu Hause kann das System sinnvoll sein. In kleinen oder größeren Gruppen aus Gästen kann es nicht immer leicht für den Gastgeber sein, gleichzeitig mehrere Sachen zu managen. Das System hilft, die richtige Musik für die Stimmung der Party, sowie die passenden Cocktailrezepte zu finden. Dem Gastgeber wird eine Menge Arbeit abgenommen, und er/sie kann sich stärker auf die Gäste seiner Feier konzentrieren.
