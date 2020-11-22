@@ -1,1 +1,1 @@
-Bild
+[[images/Domaenenmodell.png]]
