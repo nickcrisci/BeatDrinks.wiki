@@ -56,5 +56,3 @@ Use Case Instanz/Szenario:
 ---TEXT---
 Zudem wurde ein erstes Logo basierend auf den Eigenschaften und Namen entworfen, welches unten zu sehen ist.
 [[images/Cockify_icon.png]]
-
-[[images/seb_logo.png]]
