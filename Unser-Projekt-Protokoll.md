@@ -51,3 +51,8 @@ Use Case Instanz/Szenario:
 2. Besonders kleinere Barbetreiber haben nicht immer die größte Expertise, wenn es darum geht, die richtige Musik auszuwählen, die in der Kneipe/Bar läuft. Außerdem sind große Rezeptbücher für aufwendigere Cocktails sehr unpraktisch in solch einer Umgebung. Hier würde unser System Abhilfe schaffen, da es dem Barkeeper die Arbeit abnimmt, Rezepte für bestellte Cocktails herauszusuchen, und liefert dabei noch die passende Musik.
 
 3. Auch in kleineren Party-Szenarien zu Hause kann das System sinnvoll sein. In kleinen oder größeren Gruppen aus Gästen kann es nicht immer leicht für den Gastgeber sein, gleichzeitig mehrere Sachen zu managen. Das System hilft, die richtige Musik für die Stimmung der Party, sowie die passenden Cocktailrezepte zu finden. Dem Gastgeber wird eine Menge Arbeit abgenommen, und er/sie kann sich stärker auf die Gäste seiner Feier konzentrieren.
+
+### 22.11.2020
+---TEXT---
+Zudem wurde ein erstes Logo basierend auf den Eigenschaften und Namen entworfen, welches unten zu sehen ist.
+[[images/Cockify_icon.png]]
