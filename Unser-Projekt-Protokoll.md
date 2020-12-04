@@ -13,8 +13,8 @@ API-Suchmaschine: [npmjs](https://www.npmjs.com/) || [Api List](https://apilist.
 ***
 
 ### **15.11.2020**
+Um ein anfängliches Verständnis für APIs zu entwickeln wurden nach häufig genutzen APIs im Internet gesucht. Sie offenbarten einen ungefähren Blick auf die Möglichkeiten, die mit der Einbindung von APIs ins eigene Projekt möglich sind.
 
-weitere APIs:
 1.  Currency Exchange API
 2.  Deezer API
 3.  Chicken Coop (unofficial Metacritics API)
@@ -52,12 +52,20 @@ Use Case Instanz/Szenario:
 
 3. Auch in kleineren Party-Szenarien zu Hause kann das System sinnvoll sein. In kleinen oder größeren Gruppen aus Gästen kann es nicht immer leicht für den Gastgeber sein, gleichzeitig mehrere Sachen zu managen. Das System hilft, die richtige Musik für die Stimmung der Party, sowie die passenden Cocktailrezepte zu finden. Dem Gastgeber wird eine Menge Arbeit abgenommen, und er/sie kann sich stärker auf die Gäste seiner Feier konzentrieren.
 
-### 22.11.2020
----TEXT---
-Zudem wurde ein erstes Logo basierend auf den Eigenschaften und Namen entworfen, welches unten zu sehen ist.
-[[images/Cockify_icon.png]]
-
+***
 
 ### 23.11.2020
-Eine alternative Logo-Idee wurde erstellt.
+Eine erste Logo-Idee wurde erstellt, welche die grundlegenden Eigenschaften unserer Web API visualisieren soll.
 [[images/logo_seb.png]]
+
+***
+
+### 3.12.2020
+Zunächst wurde das Logo und der zugehörige Banner unserer Web API überarbeitet.
+[[images/beatdrinks_icon.png]]
+
+Anschließend wurden sich damit befasst, wie nun auf die Spotify Web API zugegriffen werden kann. Mit dem erhaltenen Wissen soll ein "proof of concept" im Anschluss erstellt werden.
+Folgende Erkenntnisse konnten aus der Recherche ableiten werden:
+1. a
+2. b
+3. c
