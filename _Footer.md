@@ -1,1 +1,1 @@
-![](images/Banner22112020.png)
+![](images/beatdrinks_banner.png)
