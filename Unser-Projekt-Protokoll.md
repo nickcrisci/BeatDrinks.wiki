@@ -35,16 +35,16 @@ Nach der heutigen Vorlesung zu Diensten im Web wurde die Relevanz der Nutzerdate
 
 Domäne/Problemraum: **Von der Arbeit abschalten**
 
-_--> Das grundlegende Ziel eines Systems_: Es soll den Nutzer in der Domäne unterstützen. Dies kann zu Teilen geschehen.
+_--> Das grundlegende Ziel eines Systems_: Es soll den Nutzer in der Domäne unterstützen und Problem/Teilprobleme lindern oder gar lösen.
 
-Um die Domäne zu erfassen, wurde beschlossen, auf Microsoft Teams [LINK] zurückzugreifen. Dort sollen erste Entwürfe des Domänenmodells anhand der Analyse des Domänraums gemeinsam konzipiert werden in den nächsten Tagen.
+Um die Domäne zu erfassen, wurde beschlossen, mithilfe von Figma zu erstellen. Dort sollen erste Entwürfe des Domänenmodells anhand der Analyse des Domänraums gemeinsam in den nächsten Tagen konzipiert werden.
 
-Zielhierarchie:
+**Zielhierarchie**:
 1. strategische Ziele: Ablenkung vom Alltag, Findungsübernahme von Entspannungsmitteln
 2. taktische Ziele: automatisiertes Zusammenstellen von passenden Komponenten, Freizeitaktivitäten, Stimmungsunterstützung
 3. operative Ziele: passende Kombination aus Cocktail & Musik
 
-Use Case Instanz/Szenario:
+**Use Case Instanz/Szenario**:
 1. Der gestresste Nutzer kommt von seinem Arbeitsplatz nach Hause und möchte nun einfach nur entspannen. Als Alternative zum klassischen "Feierabendbier" möchte er/sie sich nun einen Cocktail genehmigen. Zur Entspannung zu Hause gehört auch die richtige Musik, um den Tag ausklingen zu lassen. An dieser Stelle kommt unser System ins Spiel, mit dem der Nutzer sich eine passende Kombination aus einem Cocktailrezept und einer Playlist aus Musik heraussuchen kann, damit er es nicht selbst machen muss.
 
 2. Besonders kleinere Barbetreiber haben nicht immer die größte Expertise, wenn es darum geht, die richtige Musik auszuwählen, die in der Kneipe/Bar läuft. Außerdem sind große Rezeptbücher für aufwendigere Cocktails sehr unpraktisch in solch einer Umgebung. Hier würde unser System Abhilfe schaffen, da es dem Barkeeper die Arbeit abnimmt, Rezepte für bestellte Cocktails herauszusuchen, und liefert dabei noch die passende Musik.
