@@ -57,4 +57,7 @@ Use Case Instanz/Szenario:
 Zudem wurde ein erstes Logo basierend auf den Eigenschaften und Namen entworfen, welches unten zu sehen ist.
 [[images/Cockify_icon.png]]
 
+
+### 23.11.2020
+Eine alternative Logo-Idee wurde erstellt.
 [[images/logo_seb.png]]
