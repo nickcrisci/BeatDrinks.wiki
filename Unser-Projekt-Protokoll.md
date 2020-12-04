@@ -2,18 +2,17 @@
 ## Zur Protokollierung unserer Besprechungen
 
 ### **14.11.2020**
-Wir haben uns auf dem Discord Server [[zum Beitreten hier klicken](https://discord.gg/pWBd9ymhkX)] um 14:00 Uhr getroffen und uns erste Gedanken zur Projektidee gemacht. Dabei sind auch mehrere Ideen entstanden, über die wir jedoch noch weiter diskutieren müssen.
+Wir haben uns auf dem Discord Server [[zum Beitreten hier klicken](https://discord.gg/pWBd9ymhkX)] um 14:00 Uhr getroffen und uns erste Gedanken zur Projektidee gemacht. Dabei sind auch mehrere Ansätze entstanden, über die wir jedoch noch weiter diskutieren müssen.
 
-folgende APIs werden begutachtet:
+Ohne weiteres Recherchieren kamen uns folgende APIs in den Sinn:
 1. [Google Maps Places API](https://developers.google.com/places/web-service/overview?hl=de)
 2. [Spotify Web API](https://developer.spotify.com/documentation/web-api/)
-
-API-Suchmaschine: [npmjs](https://www.npmjs.com/) || [Api List](https://apilist.fun/) || [ProgrammableWeb](https://www.programmableweb.com/apis/directory)
 
 ***
 
 ### **15.11.2020**
 Um ein anfängliches Verständnis für APIs zu entwickeln wurden nach häufig genutzen APIs im Internet gesucht. Sie offenbarten einen ungefähren Blick auf die Möglichkeiten, die mit der Einbindung von APIs ins eigene Projekt möglich sind.
+API-Suchmaschine: [npmjs](https://www.npmjs.com/) || [Api List](https://apilist.fun/) || [ProgrammableWeb](https://www.programmableweb.com/apis/directory)
 
 1.  Currency Exchange API
 2.  Deezer API
@@ -36,7 +35,7 @@ Nach der heutigen Vorlesung zu Diensten im Web wurde die Relevanz der Nutzerdate
 
 Domäne/Problemraum: **Von der Arbeit abschalten**
 
---> Ziel: Unser System soll den Nutzer in der Domäne unterstützen (zu Teilen!).
+_--> Das grundlegende Ziel eines Systems_: Es soll den Nutzer in der Domäne unterstützen. Dies kann zu Teilen geschehen.
 
 Um die Domäne zu erfassen, wurde beschlossen, auf Microsoft Teams [LINK] zurückzugreifen. Dort sollen erste Entwürfe des Domänenmodells anhand der Analyse des Domänraums gemeinsam konzipiert werden in den nächsten Tagen.
 
