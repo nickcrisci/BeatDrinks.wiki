@@ -12,6 +12,7 @@ Ohne weiteres Recherchieren kamen uns folgende APIs in den Sinn:
 
 ### **15.11.2020**
 Um ein anfängliches Verständnis für APIs zu entwickeln wurden nach häufig genutzen APIs im Internet gesucht. Sie offenbarten einen ungefähren Blick auf die Möglichkeiten, die mit der Einbindung von APIs ins eigene Projekt möglich sind.
+
 API-Suchmaschine: [npmjs](https://www.npmjs.com/) || [Api List](https://apilist.fun/) || [ProgrammableWeb](https://www.programmableweb.com/apis/directory)
 
 1.  Currency Exchange API
