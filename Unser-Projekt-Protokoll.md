@@ -17,13 +17,13 @@ API-Suchmaschine: [npmjs](https://www.npmjs.com/) || [Api List](https://apilist.
 
 1.  Currency Exchange API
 2.  Deezer API
-3.  Chicken Coop (unofficial Metacritics API)
+3.  Chicken Coop
 4.  IMDb API
 5.  Temp Mail API
-6.  uNoGS API (unofficial Netflix API)
+6.  uNoGS API
 7.  "Kochrezepte API" / [Cocktail Db API](https://www.thecocktaildb.com/api.php)
 8.  Jokes API
-9.  [PokeAPI](https://pokeapi.co/) / Pokemon GO
+9.  [PokeAPI](https://pokeapi.co/)
 10. Minecraft API
 11. Dropbox API
 12. TheAudioDB
@@ -60,12 +60,19 @@ Eine erste Logo-Idee wurde erstellt, welche die grundlegenden Eigenschaften unse
 
 ***
 
-### 3.12.2020
+### 4.12.2020
 Zunächst wurde das Logo und der zugehörige Banner unserer Web API überarbeitet.
 [[images/beatdrinks_icon.png]]
+Neben der Einholung eines Spotify-API-Keys für das anstehende Projekt wurde das Domänenmodell zur zuvor genannten Domäne finalisiert, welches noch zu einer Concept Map umgestaltet werden muss. Abrufbar ist diese in unserem [Wiki-LINK]. 
 
-Anschließend wurden sich damit befasst, wie nun auf die Spotify Web API zugegriffen werden kann. Mit dem erhaltenen Wissen soll ein "proof of concept" im Anschluss erstellt werden.
+***
+
+### 5.12.2020
+Zu Beginn wurde sich damit befasst, wie nun auf die Spotify Web API zugegriffen werden kann. Mit dem erhaltenen Wissen soll ein "proof of concept" im Anschluss erstellt werden.
 Folgende Erkenntnisse konnten aus der Recherche abgeleitet werden:
 1. a
 2. b
 3. c
+...
+
+Danach wurden mithilfe der Concept Map Anwendungslogiken formuliert, welche das entstehende System realisieren soll.
