@@ -64,7 +64,7 @@ Zunächst wurde das Logo und der zugehörige Banner unserer Web API überarbeite
 [[images/beatdrinks_icon.png]]
 
 Anschließend wurden sich damit befasst, wie nun auf die Spotify Web API zugegriffen werden kann. Mit dem erhaltenen Wissen soll ein "proof of concept" im Anschluss erstellt werden.
-Folgende Erkenntnisse konnten aus der Recherche ableiten werden:
+Folgende Erkenntnisse konnten aus der Recherche abgeleitet werden:
 1. a
 2. b
 3. c
