@@ -56,13 +56,16 @@ Um die Domäne zu erfassen, wurde beschlossen, mithilfe von Figma zu erstellen. 
 
 ### 23.11.2020
 Eine erste Logo-Idee wurde erstellt, welche die grundlegenden Eigenschaften unserer Web API visualisieren soll.
+
 [Logokonzept 1](https://raw.githubusercontent.com/wiki/nickcrisci/GDWWS2021_Crisci_Johne_Brock/images/logo_seb.png?token=ARTKFJMRERMDMQ2BFSUS3TK72QP7W)
 
 ***
 
 ### 4.12.2020
 Zunächst wurde das Logo und der zugehörige Banner unserer Web API überarbeitet.
+
 [[images/beatdrinks_icon.png]]
+
 Neben der Einholung eines Spotify-API-Keys für das anstehende Projekt wurde das Domänenmodell zur zuvor genannten Domäne finalisiert, welches noch zu einer Concept Map umgestaltet werden muss. Abrufbar ist diese in unserem [Wiki-LINK]. 
 
 ***
