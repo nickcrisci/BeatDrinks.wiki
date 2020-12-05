@@ -80,4 +80,5 @@ Folgende Erkenntnisse konnten aus der Recherche abgeleitet werden:
 
 Danach wurden mithilfe der Concept Map Anwendungslogiken formuliert, welche das entstehende System realisieren soll.
 Die Anwendungslogik wurde anhand von erstem Pseudocode modelliert und bedient sich an einem groben ersten Klassenmodell.
+Das Klassenmodell beschreibt dabei primär, wie die verschiedenen Klassen miteinander verbunden sind, und wann sie aufeinander zugreifen müssen. 
 Dabei war das Wissen über die Spotify-API hilfreich, da wir beispielsweise gelernt haben, mit welchen Werten Spotify die Stimmung eines Songs beschreibt, und wir eine Idee erhalten konnten, wie die Kommunikation schlussendlich aussehen muss, und wie wir beispielsweise die Stimmung, mit der unser System arbeitet übersetzen in Werte, die für Spotify logisch sind.
