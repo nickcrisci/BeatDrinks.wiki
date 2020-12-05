@@ -56,7 +56,7 @@ Um die Domäne zu erfassen, wurde beschlossen, mithilfe von Figma zu erstellen. 
 
 ### 23.11.2020
 Eine erste Logo-Idee wurde erstellt, welche die grundlegenden Eigenschaften unserer Web API visualisieren soll.
-[[images/logo_seb.png]]
+[Logokonzept 1](https://raw.githubusercontent.com/wiki/nickcrisci/GDWWS2021_Crisci_Johne_Brock/images/logo_seb.png?token=ARTKFJMRERMDMQ2BFSUS3TK72QP7W)
 
 ***
 
