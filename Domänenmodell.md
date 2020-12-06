@@ -9,5 +9,14 @@ Jedoch war diese Version noch zu grob, um den gesamtem Domänenraum erfassen zu 
 
 [[images/domainmodel_v2.png]]
 
+
+
+# User Journeys
+
+[[images/userjourney1.png]]
+[[images/userjourney2.png]]
+[[images/userjourney3.png]]
+[[images/userjourney4.png]]
+
 # Technisches Grundkonzept
 --Bilder--
