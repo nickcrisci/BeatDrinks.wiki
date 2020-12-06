@@ -102,3 +102,5 @@ Die neuen User Journeys behandeln folgende Situationen:
 
 **4)** Ein Nutzer gibt seine Präferenzen in spezifischeren Werten an; z.B. bestimmte Cocktail-Zutaten, bestimmte Musikrichtung,... und erhält ein Rezept und Musik, die auf diese Präferenzen zugeschnitten sind.
 
+
+Anschließend wurde der Pseudocode weiter ausgearbeitet und an entsprechenden Stellen um weitere Funktionalitäten erweitert. Die User Journeys haben stark geholfen, Abläufe zu finden, welche im Pseudocode noch nicht repräsentiert waren. Außerdem wurden die erstellten Domänenmodelle und User Journeys im Git hinzugefügt und dokumentiert.
