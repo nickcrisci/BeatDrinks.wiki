@@ -88,7 +88,8 @@ Erste User Journeys wurden erstellt. Diese dienen dazu, chronologisch den Weg vo
 Die User Journeys behandeln bis dato folgende Situationen:
 
 **1)** Ein Nutzer stellt eine Anfrage mit einer angegebenen Stimmung an Beatdrinks, und erhält am Ende ein Cocktailrezept und Musik
-**2)** Ein Nutzer hat bereits Rezept und Musik erhalten, doch etwas gefällt ihm nicht. Eine neue Anfrage mit anderen Präferenzen wird gestellt, und          der Nutzer erhält schließlich eine neue Kombination.
+
+**2)** Ein Nutzer hat bereits Rezept und Musik erhalten, doch etwas gefällt ihm nicht. Eine neue Anfrage mit anderen Präferenzen wird gestellt, und der Nutzer erhält schließlich eine neue Kombination.
 
 ***
 
