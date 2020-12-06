@@ -100,3 +100,5 @@ Die neuen User Journeys behandeln folgende Situationen:
 
 **3)** Ein Nutzer hat bereits Rezept und Musik erhalten, doch eine bestimmte Zutat des Cocktails gefällt ihm nicht (z.B. mag er kein Kokos). Er gibt an, welche Zutat unerwünscht ist, und erhält ein neues Rezept für einen Cocktail ohne diese Zutat. Das System merkt sich, welche Zutat unerwünscht ist.
 
+**4)** Ein Nutzer gibt seine Präferenzen in spezifischeren Werten an; z.B. bestimmte Cocktail-Zutaten, bestimmte Musikrichtung,... und erhält ein Rezept und Musik, die auf diese Präferenzen zugeschnitten sind.
+
