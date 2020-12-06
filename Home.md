@@ -2,7 +2,7 @@
 
 Projekt: [Protokoll][1]
 
-Projekt: [Domänenmodell][2]
+Projekt: [diverse Konzeptzeichnungen][2]
 
 Einarbeitung: [Paul Johne][5]
 
