@@ -71,15 +71,10 @@ Neben der Einholung eines Spotify-API-Keys für das anstehende Projekt wurde das
 ***
 
 ### 5.12.2020
-Zu Beginn wurde sich damit befasst, wie nun auf die Spotify Web API zugegriffen werden kann. Mit dem erhaltenen Wissen soll ein "proof of concept" im Anschluss erstellt werden.
-Folgende Erkenntnisse konnten aus der Recherche abgeleitet werden:
-1. a
-2. b
-3. c
-...
+Zu Beginn wurde sich damit befasst, wie nun auf die Spotify Web API zugegriffen werden kann. Dafür wurde ein Developer Account beim besagten Anbieter erstellt und ein Key beantragt. Mit der zur Verfügung gestellten Dokumentation der Spotify API soll eine Anwendungslogik ähnlich einem Klassendiagramm erstellt werden und ein "proof of concept" einerseits über erstellte User Journeys und andererseits mit Codebeispielen die Möglichkeiten der Web API aufzeigen.
 
-Danach wurden mithilfe der Concept Map Anwendungslogiken formuliert, welche das entstehende System realisieren soll.
-Die Anwendungslogik wurde anhand von erstem Pseudocode modelliert und bedient sich an einem groben ersten Klassenmodell.
+Danach wurden mithilfe des Domänenmodells Anwendungslogiken in Form von User Journeys formuliert, welche das entstehende System realisieren soll.
+Die Anwendungslogik wurde anhand von ersten Pseudocode modelliert und bedient sich an einem groben ersten Klassenmodell.
 Das Klassenmodell beschreibt dabei primär, wie die verschiedenen Klassen miteinander verbunden sind, und wann sie aufeinander zugreifen müssen. 
 Dabei war das Wissen über die Spotify-API hilfreich, da wir beispielsweise gelernt haben, mit welchen Werten Spotify die Stimmung eines Songs beschreibt, und wir eine Idee erhalten konnten, wie die Kommunikation schlussendlich aussehen muss, und wie wir beispielsweise die Stimmung, mit der unser System arbeitet übersetzen in Werte, die für Spotify logisch sind.
 
