@@ -9,4 +9,6 @@ Seit Semesterbeginn wurde dann das Tempo etwas angezogen, und nun wurden die Leh
 
 Zusätzlich wurde das erste Aufgabenblatt zu JavaScript erfolgreich bearbeitet.
 
-Aktuell (5.12.) sind die Grundlagen für das Arbeiten mit JS und Node.Js solide vorhanden, erste Arbeiten mit realem Code sind nun möglich.
+Zum 5.12. sind die Grundlagen für das Arbeiten mit JS und Node.Js solide vorhanden, erste Arbeiten mit realem Code sind nun möglich.
+
+Anschließend wurden das zweite und dritte Arbeitsblatt zu JavaScript erfolgreich abgeschlossen. Vor allem das dritte Blatt war dabei für besondere Relevanz im Bezug zu diesem Projekt, da es nach aktuellem Stand geplant ist, die Cocktail-Rezepte in einer JSON abzuspeichern, und die Grundlagen zur Bearbeitung von Objekten in einer JSOn Datei nun sicher vorhanden sind. 
