@@ -2,6 +2,7 @@ Im folgenden werden unsere erstellten User Journeys anhand von einem „proof of
 auf den Programmablauf dargestellt. Ziel ist es, konkret darzustellen, welche Elemente des Systems bei einem bestimmten Vorhaben eines Nutzers zum Einsatz kommen, und mit welchen Mitteln sie miteinander interagieren.
 
 
+
 ***User Journey 1 : Nutzer stellt Anfrage an Beatdrinks und übergibt eine Stimmung***
 
 Ziel ist es, dass dem Nutzer anhand einer ausgewählten Stimmung ein Song / eine Playlist sowie ein Rezept für einen zur Stimmung passenden Cocktail geliefert wird.
@@ -14,6 +15,8 @@ _Exit-Kriterien_: Das System erhält erfolgreich eine gültige Stimmung, und ans
 _Fail-Kriterien_: Ein oder mehrere Eingaben oder zurückgegebene Daten des Nutzers, der Spotify-API oder der Cocktails.JSON sind fehlerhaft oder nicht vorhanden. Der Ablauf kann nicht erfolgreich beendet werden.
 
 _Fallbacks_: Bei einem Fehler im Ablauf gibt es außer einer erneuten Anfrage bei fehlerhaften Daten keine anderen Ansätze, da dieser Ablauf die fundamentale Funktion des Systems darstellt. Wenn er nicht funktioniert, macht der Rest des Systems auch keinen Sinn.
+
+
 
 
 ***User Journey 2 : Erneuter Kombinationsversuch***
@@ -29,6 +32,8 @@ _Fail-Kriterien_: Ein oder mehrere Eingaben oder zurückgegebene Daten des Nutze
 _Fallbacks_: Falls dem Nutzer die Rückgabe erneut nicht gefällt, kann er dies erneut angeben. Dann wird User Journey 2 so lange ausgeführt, bis der Nutzer ein Ergebnis erhält, mit dem er zufrieden ist. (Oder im schlimmsten Fall aufgibt)
 
 
+
+
 ***User Journey 3 : Nutzer möchte keinen Cocktail mit einer bestimmten Zutat***
 
 Ziel ist es, die Präferenzen des Nutzers zu verarbeiten und für die Zukunft zu speichern, um zu vermeiden, dass ihm überhaupt Cocktails vorgeschlagen werden, welche er definitiv nicht mag. 
@@ -42,8 +47,16 @@ _Fail-Kriterien_: Ein oder mehrere Eingaben oder zurückgegebene Daten des Nutze
 _Fallbacks_: Falls dem Nutzer bei dem neu gelieferten Cocktail immer noch eine Zutat nicht gefällt, wird User Journey 3 erneut ausgeführt. Sollte ihm etwas anderes nicht gefallen, wird User Journey 2 erneut durchgeführt.
 
 
-***User Journey 4 : Spezielle Wünsche verarbeiten*
+
+
+***User Journey 4 : Spezielle Wünsche verarbeiten***
 
 Ziel ist es, dem Nutzer vollständige Kontrolle über seine Eingaben zu ermöglichen. Zum Nachteil der Simplizität kann der Nutzer anhand von spezifischen Eingaben ganz speziell auf ihn zugeschnittene Rückgaben erzielen.
 
-Zu Beginn dieses Ablaufs gibt der Nutzer an, dass er eine Anfrage mit spezifischen Wünschen an das System stellen möchte.
+Zu Beginn dieses Ablaufs gibt der Nutzer an, dass er eine Anfrage mit spezifischen Wünschen an das System stellen möchte. Das System bietet ihm daraufhin die Möglichkeit, beispielsweise spezielle Zutaten eines Cocktails, eine bestimmte Musikrichtung etc. anzugeben. Außerdem erhält der Nutzer die Möglichkeit, Elemente mit besonderen Eigenschaften aus der Rückgabe herauszufiltern (z.B.: Cocktails mit Ananas, aber kein Pina Colada, Musik vom Genre HipHop, aber keine Titel von Drake, ...) Das System verarbeitet diese Daten und stellt Anfragen an Spotify und die Cocktails.JSON mit den gewählten Kriterien. Abschließend wird dem Nutzer ein Objekt der Klasse "Combination" zurückgegeben, was seinen Kriterien entspricht.
+
+_Exit-Kriterien_: Alle eingegeben Daten sind vollständig, nicht fehlerhaft, und können angewendet werden. Der Nutzer akzeptiert das ihm gelieferte Ergebnis.
+
+_Fail-Kriterien_: Ein oder mehrere Eingaben oder zurückgegebene Daten des Nutzers, der Spotify-API oder der Cocktails.JSON sind fehlerhaft oder nicht vorhanden, oder ein Kriterium kann nicht angewendet werden (z.B. wenn der Nutzer nur Cocktails mit einer bestimmten Zutat erhalten möchte, diese Zutat aber bei keinem Cocktail vorhanden ist.)
+
+_Fallbacks_: Der Nutzer kann es erneut mit anderen Eingaben versuchen, so lange, bis der Ablauf fehlerfrei funktioniert und er mit dem Ergebnis zufrieden ist.
