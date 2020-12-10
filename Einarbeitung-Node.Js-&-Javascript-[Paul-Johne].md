@@ -119,7 +119,8 @@ Wie bereits in den Vorlesungen erwähnt, aber auch von Teammitgliedern empfohlen
 ***
 
 (Aufgabenblatt 3):
-1. JSON-Datenbasis aus "unsortedCities.json":
+JSON-Datenbasis aus "unsortedCities.json":
+
     [
         {
             "id": 0,
@@ -147,7 +148,7 @@ Wie bereits in den Vorlesungen erwähnt, aber auch von Teammitgliedern empfohlen
         },...]
         
 
-2. Sortierer-Modul (auch im repository gespeichert für Beatdrinks):
+Sortierer-Modul (auch im repository gespeichert für Beatdrinks):
 
     function sortWithKey(comparatorKey) {
         return (objA, objB) => {
@@ -172,7 +173,7 @@ Wie bereits in den Vorlesungen erwähnt, aber auch von Teammitgliedern empfohlen
         sortWithPopulation
     }
 
-3. Bearbeitung der Json-File:
+Bearbeitung der Json-File:
 
 code
 
