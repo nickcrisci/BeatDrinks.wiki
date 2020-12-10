@@ -22,8 +22,8 @@ code
 Für das Verständnis von Node.js wurde primär die Videoreihen von [thenativeweb](https://www.thenativeweb.io/learning/techlounge-nodejs#playlist) verwendet und parallel mitgekodiert. Um im Projekt angemessen voranzukommen, sollen mindestens die ersten 10 Videos aus der Reihe angeschaut werden. Aus zeitlichen und technischen Schwierigkeiten konnten davon zum aktuellen Stand (10.12.2020) nur 5 von 10 Videos vollständig bearbeitet werden.
 
 ### Mitgeschriebener Code aus der Node.js-Videoreihe mit Kommentaren
-
 (aus Folge 4):
+
     'use strict' //zur unüblichen Auslösung eines Abbruchs bei Fehlern
 
     const http = require('http')
@@ -75,3 +75,5 @@ Für das Verständnis von Node.js wurde primär die Videoreihen von [thenativewe
     })
 
 ***
+
+(code)
