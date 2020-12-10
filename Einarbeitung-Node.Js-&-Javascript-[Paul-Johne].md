@@ -10,11 +10,117 @@ Wie bereits in den Vorlesungen erwähnt, aber auch von Teammitgliedern empfohlen
 
 ### Bearbeitung der Aufgabenblätter
 (Aufgabenblatt 1):
-code
+
+    const maxRating = 5;
+    var storeRatingAmout = 80;
+    let lastRating;
+
+    console.log(`maxRating: ${maxRating}, 
+    storeRatingAmout: ${storeRatingAmout},
+    lastRating: ${lastRating}`)
+
+    const addRating = (rating) => {
+        if (rating > maxRating) {
+            rating = maxRating
+        } else {
+            lastRating = rating
+            ++storeRatingAmout
+        }
+    }
+
+    addRating(3)
+    addRating(2)
+
+    console.log(`maxRating: ${maxRating}, 
+    storeRatingAmout: ${storeRatingAmout},
+    lastRating: ${lastRating}`)
+
+    const readline = require('readline')
+
+    const rl = readline.createInterface({
+        input: process.stdin,
+        output: process.stdout
+    })
+
+    const addingRandomRatingAmount = (n) => {
+        for (let x = 0; x < n; x++) {
+            let randomNumber = Math.floor(Math.random() * 6)
+            addRating(randomNumber)
+            console.log(`maxRating: ${maxRating}, storeRatingAmout: ${storeRatingAmout}, lastRating: ${lastRating}`)
+        }
+    }
+
+    rl.question('Bitte geben Sie eine neue Bewertung ein: ', function (answer) {
+        addRating(answer)
+        rl.close()
+        console.log(`maxRating: ${maxRating}, storeRatingAmout: ${storeRatingAmout}, lastRating: ${lastRating}` + '\n')
+        addingRandomRatingAmount(8)
+    })
 
 ***
 
-code
+(Aufgabenblatt 2):
+
+    const maxRating = 5
+
+    class Rating{
+        constructor(name, stars) {
+            this.name = name
+            if (stars > maxRating) {
+                this.stars = maxRating
+            } else if (stars < 0) {
+                this.stars = 0
+            } else {
+                this.stars = stars
+            }
+        }
+    }
+
+    let rating1 = new Rating("War richtig beschissen, neh?", 2)
+    let rating2 = new Rating("So gut wie MCI", -1)
+    let rating3 = new Rating("Screendesignbewertungen sind special", 8)
+
+    let ratingStorage = [rating1, rating2, rating3]
+    console.log(`Anzahl Bewertungen: ${ratingStorage.length} | Letzte Bewertung: ${ratingStorage[0].name} , Sterne: ${ratingStorage[0].stars}`)
+    console.log(`Anzahl Bewertungen: ${ratingStorage.length} | Letzte Bewertung: ${ratingStorage[1].name} , Sterne: ${ratingStorage[1].stars}`)
+    console.log(`Anzahl Bewertungen: ${ratingStorage.length} | Letzte Bewertung: ${ratingStorage[2].name} , Sterne: ${ratingStorage[2].stars}`)
+
+    let ratings = Object()
+    ratings.letzteBewertung = ratingStorage[ratingStorage.length - 1].name
+    ratings.stars = ratingStorage[ratingStorage.length - 1].stars
+    ratings.Amount = ratingStorage.length
+
+    const durchschnitt = (someArray) => {
+        let sum = 0
+        someArray.forEach((value) => {
+            sum += value.stars
+        })
+        return (sum/someArray.length)
+    }
+
+    console.log(`Aktueller Durchschnitt: ${durchschnitt(ratingStorage).toFixed(2)}`)
+
+    // Nr. 5: Scope
+
+    const hello = "hello"
+
+    const selbstgewaehlterName = () => {
+        const world = " World"
+        return hello.concat(world)
+    }
+    console.log(selbstgewaehlterName())
+
+    const aussagekraeftigerName = () => {
+        const world = " World" //muss nochmal definiert werden, da nur lokal in Funktion existiert
+        return world.concat(hello)
+    }
+    console.log(aussagekraeftigerName())
+
+***
+
+(Aufgabenblatt 3):
+
+<CODE>
 
 ***
 
