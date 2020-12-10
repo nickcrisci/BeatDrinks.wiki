@@ -104,6 +104,6 @@ Anschließend wurde der Pseudocode weiter ausgearbeitet und an entsprechenden St
 ### 10.12.2020
 Um die Arbeitsaufteilung bis zum ersten Meilenstein festzuhalten, wurden gemeinsam mit Figma eine [Arbeitsmatrix](https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Arbeitmatrix-(Meilenstein-10.12.2020)) erstellt.
 
-Bei der weiteren Besprechung wurde klar, dass die ürsprüngliche Aufteilung des proof-of-concept, der Anwendungslogik und des Pseudocodes fehlinterpretiert wurde. Nun wurde die Anwendungslogik und das Klassenmodell in den Pseudocode gelegt, sodass im proof-of-concept alleinig die Verwendung in textueller Form geschieht.
+Bei der weiteren Besprechung wurde klar, dass die ürsprüngliche Aufteilung des proof-of-concept, der Anwendungslogik und des Pseudocodes fehlinterpretiert wurde. Nun wurde die Anwendungslogik und das Klassenmodell in den Pseudocode gelegt, sodass im proof-of-concept alleinig die Verwendung in textueller Form geschieht. Die aktuellste Version findet sich [hier](https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Proof-of-Concept).
 
 Zudem wurden untereinander die Fortschritte im Bereich Node.js und Javascript besprochen, um eine erste Angleichung des Wissenstandes für den ersten Meilenstein zu erzielen.
