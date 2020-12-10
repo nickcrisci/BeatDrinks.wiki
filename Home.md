@@ -4,6 +4,8 @@ Projekt: [Protokoll][1]
 
 Projekt: [diverse Konzeptzeichnungen][2]
 
+Projekt: [Arbeitsmatrix zum 1. Meilenstein][6]
+
 Einarbeitung: [Paul Johne][5]
 
 Einarbeitung: [Nick Crisci][4]
@@ -15,3 +17,4 @@ Einarbeitung: [Sebastian Brock][3]
 [3]: https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Einarbeitung-Node.Js-&-Javascript-%5BSebastian-Brock%5D
 [4]: https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Einarbeitung-Node.Js-&-Javascript-%5BNick-Crisci%5D
 [5]: https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Einarbeitung-Node.Js-&-Javascript-%5BPaul-Johne%5D
+[6]: https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Arbeitmatrix-(Meilenstein-10.12.2020)
