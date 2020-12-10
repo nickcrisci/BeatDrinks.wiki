@@ -32,7 +32,7 @@ API-Suchmaschine: [npmjs](https://www.npmjs.com/) || [Api List](https://apilist.
 ***
 
 ### 16.11.2020
-Nach der heutigen Vorlesung zu Diensten im Web wurde die Relevanz der Nutzerdaten, welche durch Drittmodule eventuell aufgezeichnet werden, zu schützen sind, sodass primär nach Open Data Services gesucht wird. Zunächst muss die Domäne/Nutzungskontext erschlossen werden, welche mit einem Domänenmodell veranschaulicht werden muss, damit anhand dieser Darstellung benötigte APIs Dritter ausgewählt werden können.
+Die heutige Vorlesung hat unter anderem die Nutzerdaten, welche durch Drittmodule eventuell aufgezeichnet werden und zu schützen sind, behandelt. Daher wird nun primär nach Open Data Services gesucht. Zunächst muss die Domäne/Nutzungskontext erschlossen werden, welche mit einem Domänenmodell veranschaulicht werden muss, damit anhand dieser Darstellung benötigte APIs Dritter ausgewählt werden können.
 
 Domäne/Problemraum: **Von der Arbeit abschalten**
 
