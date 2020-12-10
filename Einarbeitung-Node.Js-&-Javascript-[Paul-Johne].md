@@ -119,8 +119,36 @@ Wie bereits in den Vorlesungen erwähnt, aber auch von Teammitgliedern empfohlen
 ***
 
 (Aufgabenblatt 3):
+1. JSON-Datenbasis aus "unsortedCities.json":
+    [
+        {
+            "id": 0,
+            "name": "Berlin",
+            "bundesland" : "Berlin",
+            "einwohner": 3769000
+        },
+        {
+            "id": 1,
+            "name": "Hamburg",
+            "bundesland" : "Hamburg",
+            "einwohner": 1845000
+        },
+        {
+            "id": 2,
+            "name": "Saarbrücken",
+            "bundesland" : "Saarland",
+            "einwohner": 178151
+        },
+        {
+            "id": 3,
+            "name": "Bremen",
+            "bundesland" : "Bremen",
+            "einwohner": 682986
+        },
+        ...
 
-<CODE>
+2. Sortierer-Modul (auch im repository gespeichert für Beatdrinks):
+aaa
 
 ***
 
