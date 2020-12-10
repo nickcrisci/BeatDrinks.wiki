@@ -94,7 +94,7 @@ Anschließend wurden das zweite und dritte Arbeitsblatt zu JavaScript erfolgreic
         addObject
     };
 
-*+Blatt3.js**
+**Blatt3.js**
 
     const JSONeditor = require('./JSONeditor.js');
     const prompt = require('prompt-sync')({sigint: true});
