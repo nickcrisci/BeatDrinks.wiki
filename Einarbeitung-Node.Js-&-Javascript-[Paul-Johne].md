@@ -175,7 +175,80 @@ Sortierer-Modul (auch im repository gespeichert für Beatdrinks):
 
 Bearbeitung der Json-File:
 
-code
+    /** set ref to both json-files and require the sortKeyComparator-module */
+    let refCitiesJson = require("./cities.json")
+    let refUnsortedCitiesJson = require("./unsortedCities.json")
+    const { sortWithPopulation, sortWithKey } = require("./sortKeyComparator")
+
+    /** testing accessibility of object[] */
+    comparatorKey = 'einwohner'
+    console.log("Einwohner in refUnsortedCitiesJson[1]  " + refUnsortedCitiesJson[1][comparatorKey])
+    console.log("Einwohner in refUnsortedCitiesJson[1]  " + refUnsortedCitiesJson[1].einwohner + "\n")
+
+    /** sort any Json with a defined key */
+    refUnsortedCitiesJson.sort(sortWithKey(comparatorKey))
+    refUnsortedCitiesJson.sort(sortWithKey('id'))
+    refUnsortedCitiesJson.sort(sortWithPopulation)
+
+    console.log("refUnsortedCities.json sorted by population")
+    console.log(refUnsortedCitiesJson) // only sorted during runtime
+
+    /** bind fs-module for other methode to manipulate json */
+    const fs = require("fs")
+    const pathToCitiesJson = "cities.json"
+
+    /** basic  fs usage */
+    const readJson = (myPath) => {
+        return new Promise(resolve => {
+            try {
+                fs.readFile(myPath, (err, data) => {
+                    resolve(data)
+                })
+            } catch (err) {
+                console.log("Achtung!: " + err)
+            }
+        })
+    }
+
+    const stringyfyJsonData = async function() {
+        const data = await readJson(pathToCitiesJson)
+        return JSON.parse(data)
+    }
+
+    stringyfyJsonData().then( (package) => {
+        console.log(`these cities are stored in ${stringyfyJsonData.name}: `)
+        package.forEach( (object) => {
+            console.log(object.name)
+        })
+    })
+
+    const deleteCityAtIndex = async index => {
+        const cities = await getJsonData()
+        cities.splice(index, 1)
+        fs.writeFile(citiesJson, JSON.stringify(cities), () => {
+            return
+        })
+    }
+
+    /** json manipulation without fs-module */
+    const findCityByName = (name) => {
+        refCitiesJson.forEach((value, index) => {
+            if (value.name == name) {
+                return index
+            }
+        })
+        return undefined
+    }
+
+    const deleteCityAt = (index) => {
+        refCitiesJson.splice(index, 1)
+    }
+
+    deleteCityAt(2)
+    console.log("\nrefCities.json (2nd Object in array was deleted):")
+    console.log(refCitiesJson)
+
+    // missing pieces will be added
 
 ***
 
