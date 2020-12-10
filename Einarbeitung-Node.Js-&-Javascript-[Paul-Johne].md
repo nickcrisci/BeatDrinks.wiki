@@ -182,4 +182,43 @@ Für das Verständnis von Node.js wurde primär die Videoreihen von [thenativewe
 
 ***
 
-(code)
+(aus Folge 5):
+
+    'use strict'
+
+    const http = require('http')
+    const path = require('path')
+
+    const bodyParser = require('body-parser') //notwendig, um in express POST requests entgegenzunehmen
+    const express = require('express')
+
+    const app = express()
+
+    app.use(cors()) //alle frontends können es nutzen
+    app.use(bodyParser.json({
+        limit: '100kb' //default Wert
+    }))
+
+    app.use('/', express.static(path.join(__dirname, 'client')))
+
+    app.get('/hello', (req, res) => {
+        res.cookie('user', 'paul.johne', {
+            maxAge: 24 * 60 * 60 * 1000 //24h erhalten
+        }).send('Hallo Welt!')
+    })
+
+    app.get('/articles', (req, res) => {
+        res.send([
+            { id: 1, title: 'foo' }
+        ])
+    })
+
+    app.post('/articles', (req, res) => {
+        res.send(req.body)
+    })
+
+    const server = http.createServer(app);
+
+    server.listen(3000, () => {
+        console.log('Server listening on port 3000')
+    })
