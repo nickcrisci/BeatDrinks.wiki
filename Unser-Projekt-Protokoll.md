@@ -66,7 +66,7 @@ Zunächst wurde das Logo und der zugehörige Banner unserer Web API überarbeite
 
 [Beatdrinks Logo](https://raw.githubusercontent.com/wiki/nickcrisci/GDWWS2021_Crisci_Johne_Brock/images/beatdrinks_icon.png?token=ARTKFJJQAIWIZFCTCVDXWKC72QQTQ)
 
-Neben der Einholung eines Spotify-API-Keys für das anstehende Projekt wurde das Domänenmodell zur zuvor genannten Domäne finalisiert, welches noch zu einer Concept Map umgestaltet werden muss. Abrufbar ist diese in unserem [Wiki-LINK]. 
+Neben der Einholung eines Spotify-API-Keys für das anstehende Projekt wurde das Domänenmodell zur zuvor genannten Domäne finalisiert. Abrufbar ist das Modell auf der entsprechenden [Wikiseite](https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Konzeptzeichnungen-(Dom%C3%A4nenmodell,--Anwendungslogik,-Klassendiagramme)).
 
 ***
 
