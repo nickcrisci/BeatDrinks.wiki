@@ -15,11 +15,22 @@
 
 ## HTTP-Statuscodes
 ### 100er (informative Response)
-
+| Code | Bedeutung |  Beschreibung |
+| ------------- | ------------- | ------------- |
+| 1xx  | aaa | bbb |
 ### 200er (erfolgreiche Antwort)
-
+| Code | Bedeutung |  Beschreibung |
+| ------------- | ------------- | ------------- |
+| 2xx  | aaa | bbb |
 ### 300er (Umleitung der verlangten URI)
-
+| Code | Bedeutung |  Beschreibung |
+| ------------- | ------------- | ------------- |
+| 3xx  | aaa | bbb |
 ### 400er (Client-Fehler)
-
+| Code | Bedeutung |  Beschreibung |
+| ------------- | ------------- | ------------- |
+| 4xx  | aaa | bbb |
 ### 500er (Server-Fehler)
+| Code | Bedeutung |  Beschreibung |
+| ------------- | ------------- | ------------- |
+| 5xx  | aaa | bbb |
