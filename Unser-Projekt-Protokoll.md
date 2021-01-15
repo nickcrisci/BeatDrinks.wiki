@@ -107,3 +107,8 @@ Um die Arbeitsaufteilung bis zum ersten Meilenstein festzuhalten, wurden gemeins
 Bei der weiteren Besprechung wurde klar, dass die ürsprüngliche Aufteilung des proof-of-concept, der Anwendungslogik und des Pseudocodes fehlinterpretiert wurde. Nun wurde die Anwendungslogik und das Klassenmodell in den Pseudocode gelegt, sodass im proof-of-concept alleinig die Verwendung in textueller Form geschieht. Die aktuellste Version findet sich [hier](https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Proof-of-Concept).
 
 Zudem wurden untereinander die Fortschritte im Bereich Node.js und Javascript besprochen, um eine erste Angleichung des Wissenstandes für den ersten Meilenstein zu erzielen.
+
+***
+
+### 15.1.2020
+Nach der Feststellung, dass uns zur ersten Abnahme die [REST-Schnittstellenmodellierung](https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Rest-Schnittstelle) unserer API fehlt, wurde am heutigen Tag dieses Element nachgeholt. Dabei handelt es sich um ein Artefakt, welches iterativ zu betrachten ist, da die Möglichkeit besteht, dass weitere Funktionalitäten während des Coding-Prozesses benötigt werden oder ein effizienteres Arbeiten ermöglicht.
