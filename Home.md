@@ -6,7 +6,9 @@ Projekt: [diverse Konzeptzeichnungen][2]
 
 Projekt: [Arbeitsmatrix zum 1. Meilenstein][6]
 
-Projekt: [Proof-of-Concept Beschreibung][7] 
+Projekt: [Proof-of-Concept Beschreibung][7]
+
+Projekt: [REST-Schnittstellen-Modellierung][8]
 
 Einarbeitung: [Paul Johne][5]
 
@@ -21,3 +23,4 @@ Einarbeitung: [Sebastian Brock][3]
 [5]: https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Einarbeitung-Node.Js-&-Javascript-%5BPaul-Johne%5D
 [6]: https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Arbeitmatrix-(Meilenstein-10.12.2020)
 [7]: https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Proof-of-Concept
+[8]: https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Rest-Schnittstelle
