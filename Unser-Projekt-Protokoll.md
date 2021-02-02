@@ -110,12 +110,19 @@ Zudem wurden untereinander die Fortschritte im Bereich Node.js und Javascript be
 
 ***
 
-### 14.1.2020
+### 14.1.2021
 Nach der Feststellung, dass uns zur ersten Abnahme die [REST-Schnittstellenmodellierung](https://github.com/nickcrisci/GDWWS2021_Crisci_Johne_Brock/wiki/Rest-Schnittstelle) unserer API fehlt, wurde am heutigen Tag dieses Element angefangen, dies nachzuholen. Dabei handelt es sich um ein Artefakt, welches iterativ zu betrachten ist, da die Möglichkeit besteht, dass weitere Funktionalitäten während des Coding-Prozesses benötigt werden oder ein effizienteres Arbeiten ermöglicht.
 
-### 17.1.2020
+***
+
+### 17.1.2021
 Nach der Beendigung der ersten Version der REST-Schnittstellenmodellierung konnte eine klarere Einteilung der Coding-Aufgaben erfolgen:
 
 * Sebastian Brock: Wartung, Verwaltung & Modifizieren der API-internen Cocktail-DB
-* Nick Crisci: wip
-* Paul Johne: wip
+* Nick Crisci: Verbindung der Beatdrinksinhalte + Umsetzung der Beatdrinks-Schnittstelle 
+* Paul Johne: Integrierung der Spotify API in Beatdrinks
+
+***
+
+### 3.2.2021
+Der Tag wurde genutzt, um den anderen Teammitgliedern in einem weiteren Discord-Meeting die eigene Coderealisierung und angepeilte Ziele zu vermitteln. Zudem wurden genauere Realisierungspunkte der Anwendungslogik bestimmt, die mit dem User-Input arbeiten und die andere Funktionalitäten der Cocktail-DB- und Spotify-Abfragen beeinflussen.
