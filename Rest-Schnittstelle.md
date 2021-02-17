@@ -14,7 +14,7 @@
 ##User Ressource
 | URI | Methode |  Semantik | Content-Type (req) | Content-Type (res) | Statuscode |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| /users/:id? | GET | User Anfrage | | JSON | 200 |
+| /users/:id?limit={int}&page={int} | GET | User Anfrage | | JSON | 200 |
 | /users | POST | User anlegen | JSON | JSON | 201 |
 | /users/:id | DELETE | User löschen | | | 204, 404 |
 
