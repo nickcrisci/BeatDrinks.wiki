@@ -1,1 +1,0 @@
-[[images/Arbeitsmatrix_1_GdW.png]]
