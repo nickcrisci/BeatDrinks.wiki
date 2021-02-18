@@ -9,7 +9,8 @@
 ## Cocktail&Musik Kombi Preference
 | URI | Methode |  Semantik | Content-Type (req) | Content-Type (res) | Statuscode |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| /combination| GET  | Kombination Anfragen |   | JSON  | 200 |
+| /combination/track/:userId?limit={int}&market={}&mood={} | GET  | Kombination Anfragen |   | JSON  | 200 |
+| /combination/playlist/:userId?limit={int}&market={}&mood={} | GET  | Kombination Anfragen |   | JSON  | 200 |
 
 ##User Ressource
 | URI | Methode |  Semantik | Content-Type (req) | Content-Type (res) | Statuscode |
