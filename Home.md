@@ -4,7 +4,7 @@ Projekt: [Protokoll][1]
 
 Projekt: [diverse Konzeptzeichnungen][2]
 
-Projekt: [Arbeitsmatrix zum 1. Meilenstein][6]
+Projekt: [Arbeitsmatrizen][6]
 
 Projekt: [Proof-of-Concept Beschreibung][7]
 
