@@ -126,3 +126,6 @@ Nach der Beendigung der ersten Version der REST-Schnittstellenmodellierung konnt
 
 ### 3.2.2021
 Der Tag wurde genutzt, um den anderen Teammitgliedern in einem weiteren Discord-Meeting die eigene Coderealisierung und angepeilte Ziele zu vermitteln. Zudem wurden genauere Realisierungspunkte der Anwendungslogik bestimmt, die mit dem User-Input arbeiten und die andere Funktionalitäten der Cocktail-DB- und Spotify-Abfragen beeinflussen.
+
+### Projektwoche 16. bis 19.2.2021
+Die letzten Teile der Anwendungslogik werden ergänzt und erreichbar gemacht über die diversen Subressourcen. Für die Erstellung des Videos wurde sich mündlich im Discordmeeting unterhalten, damit der Rahmen von 10 Minuten nicht überschritten wird. Eine Verlinkung des entstandenen Vorstellungsvideos wurde in der Readme Datei hinterlegt.
