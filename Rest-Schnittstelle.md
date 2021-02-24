@@ -17,20 +17,26 @@
 ### 100er (informative Response)
 | Code | Bedeutung |  Beschreibung |
 | ------------- | ------------- | ------------- |
-| 1xx  | aaa | bbb |
+
 ### 200er (erfolgreiche Antwort)
 | Code | Bedeutung |  Beschreibung |
 | ------------- | ------------- | ------------- |
-| 2xx  | aaa | bbb |
+| 200  | OK | Die Anfrage war erfolgreich |
+| 204  | No Content | Die Anfrage war erfolgreich, gibt jedoch keine Daten zurück |
+
 ### 300er (Umleitung der verlangten URI)
 | Code | Bedeutung |  Beschreibung |
 | ------------- | ------------- | ------------- |
-| 3xx  | aaa | bbb |
+
 ### 400er (Client-Fehler)
 | Code | Bedeutung |  Beschreibung |
 | ------------- | ------------- | ------------- |
-| 4xx  | aaa | bbb |
+| 400  | Bad Request | Parameter der Anfrage sind ungültig |
+| 403  | Forbidden | Der Zugriff ist mit der aktuellen Anfrage nicht gestattet |
+| 404  | Not Found | Die Ressource ist nicht vorhanden |
+
 ### 500er (Server-Fehler)
 | Code | Bedeutung |  Beschreibung |
 | ------------- | ------------- | ------------- |
-| 5xx  | aaa | bbb |
+| 500  | Internal Server Error | Server hat Schwierigkeiten mit der Anfrage |
+| 502  | Bad Gateway | Server erreicht weitere externe Softwarekomponente nicht |
